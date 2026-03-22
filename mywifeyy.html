@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Wife Sana ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#8B0000,#ff1a1a,#ff4d4d);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px 20px;
+}
+
+h1{
+font-size:40px;
+}
+
+.gallery{
+display:flex;
+flex-direction:column;
+gap:20px;
+margin:30px auto;
+max-width:400px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+button{
+background:white;
+color:#b30000;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+margin:10px;
+}
+
+.heart{
+position:fixed;
+top:-10px;
+font-size:20px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh);
+}
+}
+
+.footer{
+margin-top:30px;
+font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="myAudio" loop>
+  <source src="C:\Users\user\Music\The Metro Proposal (mp3cut.net).mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('myAudio').play()">Click To Play Our Song ❤️🎵</button>
+
+<div class="container">
+
+<h1>For My Beautiful Wife Sana ❤️</h1>
+
+<p>
+Sana, you are my happiness, my world and my everything.<br>
+From Vin to Sana forever ❤️
+</p>
+
+<div class="gallery">
+<img src="C:\Users\user\Pictures\Gemini_Generated_Image_ajrpmqajrpmqajrp.png">
+<img src="C:\Users\user\Pictures\WhatsApp Image 2026-03-11 at 12.28.47 AM.jpeg">
+</div>
+
+<button onclick="showKiss()">100 Kisses 💋</button>
+<button onclick="lovePopup()">Cute Message For My Wife ❤️</button>
+
+<p id="kiss"></p>
+
+<div class="footer">
+I love you My Wife Sarvinah ❤️ <br>
+— Your Lovely Husband Vin
+</div>
+
+</div>
+
+<script>
+function showKiss(){
+document.getElementById("kiss").innerHTML =
+"Muahhhhh 💋 ".repeat(100);
+}
+
+function lovePopup(){
+alert("Sana ❤️ You are mine only forever. I will love you always until our breath stops. — Vin");
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=Math.random()*3+2+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
